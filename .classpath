@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="src" path="lib_src"/>
+	<classpathentry kind="src" path="src"/>
+	<classpathentry kind="lib" path="jar/IQClient.jar"/>
+	<classpathentry kind="lib" path="jar/IQClientCmd.jar"/>
+	<classpathentry kind="lib" path="lib/deploy.jar"/>
+	<classpathentry kind="lib" path="lib/netscape.jar"/>
+	<classpathentry kind="lib" path="lib/servlet.jar"/>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/jdk1.5.0_20"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>

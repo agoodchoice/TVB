@@ -1,0 +1,11 @@
+package com.etnet.ui.miq;
+
+public enum ScreenViewType {
+    MIQ, MIQ_MQ, MIQ_MQ_QUARTER, MIQ_MQ_HORIZONTAL, MIQ_MQ_VERTICAL,
+
+    MIQ_DQ,
+
+    FIQ, FIQ_MQ, FIQ_MQ_QUARTER, FIQ_MQ_HORIZONTAL, FIQ_MQ_VERTICAL, FIQ_MQ_CHART,
+
+    OTHER
+}
